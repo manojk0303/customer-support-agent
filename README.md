@@ -3,6 +3,7 @@
 
 A technical support chatbot designed to help developers navigate the Crustdata API ecosystem. This project is built as a submission for the **Crustdata Build Challenge**.
 
+### Live at : [https://customer-support-agent-gold.vercel.app](https://customer-support-agent-gold.vercel.app/)
 ###  Project Status
 
 * **Level 0: Completed** ✅
@@ -26,7 +27,7 @@ A technical support chatbot designed to help developers navigate the Crustdata A
 
 1. **Clone the Repo:**
 ```bash
-git clone [your-repo-link]
+git clone https://github.com/manojk0303/customer-support-agent.git
 ```
 2. **Run Locally:**
 ```bash
