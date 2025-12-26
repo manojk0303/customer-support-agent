@@ -1,36 +1,60 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
+# Crustdata API Support Agent
 
-First, run the development server:
+A technical support chatbot designed to help developers navigate the Crustdata API ecosystem. This project is built as a submission for the **Crustdata Build Challenge**.
 
+###  Project Status
+
+* **Level 0: Completed** ✅
+* Current focus: Providing accurate technical answers and API examples based on official documentation.
+
+### Core Features
+
+- **Technical Support:** Answers questions about Crustdata's Discovery and Enrichment APIs using a custom retrieval system.
+ 
+ - **Example Generation:** Provides ready-to-use `curl` commands for common tasks like company and person searches.
+
+ - **Documentation Context:** Uses the official [Crustdata documentation](https://docs.crustdata.com/) to ensure technical accuracy.
+
+### Tech Stack
+
+- **Frontend:** Next.js (App Router)
+- **AI Engine:** Llama 3.3 70B (via Groq)
+- **UI:** Tailwind CSS with `react-markdown` and syntax highlighting for code blocks.
+
+### Quick Start
+
+1. **Clone the Repo:**
 ```bash
+git clone [your-repo-link]
+```
+2. **Run Locally:**
+```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Roadmap
 
-## Learn More
+This is a learning project with future milestones planned:
 
-To learn more about Next.js, take a look at the following resources:
+ 
+**Level 1:** Adding agentic validation for API calls and conversational memory.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+ 
+**Level 2:** Ingesting additional knowledge bases from Slack and support logs.
 
-## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+ 
+**Level 3:** Full Slack integration.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+
+---
+
+*Built for learning and exploration. Challenge reference: [Crustdata Build Challenge](uploaded:Crustdata Build Challenge_ Customer Support Agent.pdf)*
+
+---
