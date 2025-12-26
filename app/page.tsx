@@ -107,19 +107,20 @@ export default function CrustdataChat() {
                   <div className="prose prose-invert max-w-none">
                     <ReactMarkdown
                       components={{
-                        code({ node, inline, className, children, ...props }) {
+                        code(props) {
+                          const {node, inline, className, children, ...rest} = props as any;
                           const match = /language-(\w+)/.exec(className || '');
                           return !inline && match ? (
                             <SyntaxHighlighter
                               style={vscDarkPlus}
                               language={match[1]}
                               PreTag="div"
-                              {...props}
+                              {...rest}
                             >
                               {String(children).replace(/\n$/, '')}
                             </SyntaxHighlighter>
                           ) : (
-                            <code className="bg-gray-800 px-1.5 py-0.5 rounded text-sm text-blue-300" {...props}>
+                            <code className="bg-gray-800 px-1.5 py-0.5 rounded text-sm text-blue-300" {...rest}>
                               {children}
                             </code>
                           );
